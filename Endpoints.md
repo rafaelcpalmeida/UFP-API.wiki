@@ -30,14 +30,14 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 Please check bellow the accepted `types` when using the `[GET] grades` endpoint.
 ### {finals}
 The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
-### Response
+#### Response
 The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing all of the final grades for the student.
 ```JSON
 { "status" : "Ok", "message" : { "CET" : { "Programação de Aplicações WEB" : [ { "unidade" : "Introdução à Algoritmia e Programação", "nota" : "12" }, { "unidade" : "Concepção e Implementação de Sítios Web", "nota" : "14" }, { "unidade" : "Sociologia e Ética da Web", "nota" : "14" }, { "unidade" : "Técnicas de Programação Estruturada para a Web", "nota" : "11" }, { "unidade" : "Fundamentos de Programação para a Web", "nota" : "15" }, { "unidade" : "Bases de Dados para a Web", "nota" : "14" }] } } }
 ```
 ### {detailed}
 The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
-### Response
+#### Response
 The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing all of the detailed grades for the student.
 ```JSON
 { "status" : "Ok", "message" : { "Comunicação Educacional para a Web" : { "2011\/12" : [ { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_1", "nota" : "16" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_2", "nota" : "13" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_3", "nota" : "17" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_4", "nota" : "15" } ] }, "Produção de Conteúdos de Áudio e Vídeo para a Web" : { "2011\/12" : [ { "unidade" : "Produção de Conteúdos de Áudio e Vídeo para a Web", "elemento" : "Primeira Frequência", "nota" : "10" }, { "unidade" : "Produção de Conteúdos de Áudio e Vídeo para a Web", "elemento" : "Trabalhos Práticos", "nota" : "16" } ] } } }
