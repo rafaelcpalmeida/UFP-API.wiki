@@ -4,10 +4,9 @@
 <a name="endpoints" />
 ## Getting Binaries
 At the moment the available endpoints of the API are:
+* [POST] login
+* [GET] check-token
 * [GET] atm
-* [GET] atm
-* [GET] atm
-            $app->get('', 'APIController@getMB');
-            $app->get('assiduity', 'APIController@getAssiduity');
-            $app->get('grades/{type}', 'APIController@getGrades');
-            $app->get('schedule', 'APIController@getSchedule');
+* [GET] assiduity
+* [GET] grades/{type}
+* [GET] schedule
