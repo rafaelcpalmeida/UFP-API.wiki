@@ -1,5 +1,11 @@
 ## Contents
-1. <a href="#available-endpoints">Available endpoints</a>
+1. <a href="#available-endpoints">Intro</a>
+2. <a href="#available-endpoints">Requirements</a>
+3. <a href="#available-endpoints">Available endpoints</a>
+
+## Intro 
+
+## Requirements
 
 ## Available endpoints
 At the moment the available endpoints of the API are:
