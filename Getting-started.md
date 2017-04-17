@@ -1,7 +1,7 @@
 ## Contents
 1. <a href="#available-endpoints">Intro</a>
-2. <a href="#available-endpoints">Requirements</a>
-3. <a href="#available-endpoints">Available endpoints</a>
+2. <a href="#intro">Intro</a>
+3. <a href="#requirements">Requirements</a>
 
 ## Intro 
 
