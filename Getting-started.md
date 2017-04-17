@@ -1,7 +1,6 @@
 ## Contents
 1. <a href="#binaries">Available endpoints</a>
 
-<a name="endpoints" />
 ## Available endpoints
 At the moment the available endpoints of the API are:
 * [[POST] login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
