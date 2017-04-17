@@ -1,11 +1,12 @@
 ## Contents
 1. <a href="#available-endpoints">Intro</a>
 2. <a href="#intro">Intro</a>
-3. <a href="#requirements">Requirements</a>
+3. <a href="#instructions">Instructions</a>
 
 ## Intro 
+These pages serve as the API's documentation. Available endpoints and setup instructions can be found below.
 
-## Requirements
+## Instructions
 
 ## Available endpoints
 At the moment the available endpoints of the API are:
