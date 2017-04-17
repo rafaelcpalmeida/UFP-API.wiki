@@ -1,5 +1,5 @@
 ## Contents
-1. <a href="#binaries">Available endpoints</a>
+1. <a href="#available-endpoints">Available endpoints</a>
 
 ## Available endpoints
 At the moment the available endpoints of the API are:
