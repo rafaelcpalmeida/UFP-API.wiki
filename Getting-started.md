@@ -7,6 +7,9 @@
 These pages serve as the API's documentation. Available endpoints and setup instructions can be found below.
 
 ## Instructions
+These are post-installation instructions. If you're looking for installation instructions refer to the [README](https://github.com/rafaelcpalmeida/UFP-API#instalation) file.
+
+The [[POST] login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login) endpoint returns an `AES 256` encrypted string. It uses Lumen's built in encrypt functions, more information can be found at [Lumen documentation](https://lumen.laravel.com/docs/5.4/encryption). In order to work properly the `APP_KEY` option of your `.env` file MUST be a 32 character randomly generated string.
 
 ## Available endpoints
 At the moment the available endpoints of the API are:
