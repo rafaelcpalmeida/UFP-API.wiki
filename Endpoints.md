@@ -35,6 +35,13 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```JSON
 { "status" : "Ok", "message" : { "2011\/12" : { "Projecto Integrado de Aplicações Web do Lado do Cliente" : [ { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Projecto de Grupo", "nota" : "16" }, { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Teste Escrito", "nota" : "8.5" } ], "Comunicação Educacional para a Web" : [ { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_1", "nota" : "16" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_2", "nota" : "13" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_3", "nota" : "17" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_4", "nota" : "15" } ] } } }
 ```
+## [GET] queue
+The endpoint is only available using HTTP GET method. It doesn't require any kind of authentication.
+### Response
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing the information of the attending queue at the request time.
+```JSON
+{ "status" : "Ok", "message" : { "A" : { "number" : 9, "last_update" : "18:48:00", "desc" : "Ingresso-Regime Geral", "waiting" : 0 }, "C" : { "number" : 56, "last_update" : "19:57:30", "desc" : "Secretaria de Alunos", "waiting" : 0 } } }
+```
 ## [GET] schedule
 The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
 ### Response
