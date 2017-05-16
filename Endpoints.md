@@ -5,6 +5,10 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```JSON
 { "status" : "Ok", "message" : "eyJpdiI6InNzRHgwZzN3XC92b0Z3K29cLzk1REZDZz09IiwidmFsdWUiOiJEb3pDekl4OFFORXRPTmRVUVlZRVNMVEtZdWQ4YmNuZ3BmT096RHRUdWdsTE15NDh1ak9STW85l3FLajJ6RlNkS05qR0NxM1ZCalVKZ1dqRlE5Mm9qK1A0eHArNWlKSzdrWnYzMTBWU3NtZU9kdENEaTVuQUx5V3lZQWRvNW8IeiIsIm1hYyI6Ijg2ODkwMzZmZTI0OTU0NTgyMDE3Y2U3OTViMmUwYmQ3YTk3ZGE1YmNiOWVkODEyNGVlMjMzZDE5YWM9MjRhYmIifQ==" }
 ```
+If your authentication is unsuccessful you'll receive a message like:
+```JSON
+{ "status" : "Error", "message" : "Check your credentials" }
+```
 ## [GET] atm
 The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
 ### Response
