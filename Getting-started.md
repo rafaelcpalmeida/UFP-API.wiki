@@ -14,7 +14,6 @@ The [[POST] login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#pos
 ## Available endpoints
 At the moment the available endpoints of the API are:
 * [[POST] login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
-* [[GET] check-token](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-check-token)
 * [[GET] atm](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-atm)
 * [[GET] assiduity](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-assiduity)
 * [[GET] grades/{type}](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-gradestype)
