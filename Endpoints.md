@@ -23,6 +23,13 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```JSON
 { "status" : "Ok", "message" : [ { "Algoritmos e Estruturas de Dados I" : [ { "tipo" : "PL", "assiduidade" : "78" }, { "tipo" : "TP", "assiduidade" : "92" } ] }, { "Algoritmos e Estruturas de Dados II" : [ { "tipo" : "PL", "assiduidade" : "64" }, { "tipo" : "TP", "assiduidade" : "72" } ] }, { "Análise Numérica" : [ { "tipo" : "TP", "assiduidade" : "27" } ] }, { "Arquitetura de Computadores" : [ { "tipo" : "PL", "assiduidade" : "71" }] }] }
 ```
+## [GET] exam
+The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
+### Response
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing all of the exams that the student can attend.
+```JSON
+{ "status": "Ok", "message": [{ "Algoritmos e Estruturas de Dados II": [{ "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-06-05 18:00", "tipologia": "EX", "sala": [ "208", "210" ], "curso": "INN2" }, { "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-07-05 18:00", "tipologia": "ER", "sala": [ "210" ], "curso": "INN2" }, { "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-07-25 18:00", "tipologia": "EE", "sala": [ "104" ], "curso": "INN2" } ] }] }
+```
 ## [GET] grades/{type}
 Please check bellow the accepted `types` when using the `[GET] grades` endpoint.
 ### {final}
