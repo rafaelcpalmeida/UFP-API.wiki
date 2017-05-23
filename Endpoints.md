@@ -32,12 +32,12 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```JSON
 { "status" : "Ok", "message" : { "CET" : { "Programação de Aplicações WEB" : [ { "unidade" : "Introdução à Algoritmia e Programação", "nota" : "12" }, { "unidade" : "Concepção e Implementação de Sítios Web", "nota" : "14" }, { "unidade" : "Sociologia e Ética da Web", "nota" : "14" }, { "unidade" : "Técnicas de Programação Estruturada para a Web", "nota" : "11" }, { "unidade" : "Fundamentos de Programação para a Web", "nota" : "15" }, { "unidade" : "Bases de Dados para a Web", "nota" : "14" }] } } }
 ```
-### {detailed}
-The endpoint is only available using HTTP GET method. It requires a valid `token` field on the payload and will fail if the requirements aren't met. To get a `token` please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
+## [GET] menu/{language}
+The endpoint is only available using HTTP GET method. It doesn't require any kind of authentication. The languages supported are `pt` and `en`.
 #### Response
-The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing all of the detailed grades for the student.
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing the all of the available menus for every cafeteria.
 ```JSON
-{ "status" : "Ok", "message" : { "2011\/12" : { "Projecto Integrado de Aplicações Web do Lado do Cliente" : [ { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Projecto de Grupo", "nota" : "16" }, { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Teste Escrito", "nota" : "8.5" } ], "Comunicação Educacional para a Web" : [ { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_1", "nota" : "16" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_2", "nota" : "13" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_3", "nota" : "17" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_4", "nota" : "15" } ] } } }
+{ "status" : "Ok", "message" : [ { "SEG" : [ " Sopa de legumes | Filetes panados com salada russa | Massa à lavrador" ] }, { "TER" : [ " Sopa de nabos | Maruca à Bulhão Pato | Frango no churrasco" ] }, { "QUA" : [ " Sopa primavera | Posta de salmão com molho verde | Alheira com grelos" ] }, { "QUI" : [ " Sopa de couve-flor | Bacalhau com natas | Fêveras de porco grelhadas com cebolada" ] }, { "SEX" : [ " Sopa do cozido | Perna de lula assada | Lombinhos de frango panados" ] } ] }
 ```
 ## [GET] queue
 The endpoint is only available using HTTP GET method. It doesn't require any kind of authentication.
