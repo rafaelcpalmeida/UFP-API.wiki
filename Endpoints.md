@@ -21,7 +21,7 @@ The endpoint is only available using HTTP GET method. It requires a valid `token
 ### Response
 The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing the assiduity for the subjects the student attended in the current year.
 ```JSON
-{ "status" : "Ok", "message" : [ { "unidade" : "Algoritmos e Estruturas de Dados I", "tipo" : "PL", "assiduidade" : "78" }, { "unidade" : "Algoritmos e Estruturas de Dados I", "tipo" : "TP", "assiduidade" : "92" }, { "unidade" : "Algoritmos e Estruturas de Dados II", "tipo" : "PL", "assiduidade" : "100" }, { "unidade" : "Algoritmos e Estruturas de Dados II", "tipo" : "TP", "assiduidade" : "100" } ] }
+{ "status" : "Ok", "message" : [ { "Algoritmos e Estruturas de Dados I" : [ { "tipo" : "PL", "assiduidade" : "78" }, { "tipo" : "TP", "assiduidade" : "92" } ] }, { "Algoritmos e Estruturas de Dados II" : [ { "tipo" : "PL", "assiduidade" : "64" }, { "tipo" : "TP", "assiduidade" : "72" } ] }, { "Análise Numérica" : [ { "tipo" : "TP", "assiduidade" : "27" } ] }, { "Arquitetura de Computadores" : [ { "tipo" : "PL", "assiduidade" : "71" }] }] }
 ```
 ## [GET] grades/{type}
 Please check bellow the accepted `types` when using the `[GET] grades` endpoint.
