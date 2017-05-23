@@ -1,5 +1,5 @@
 ## Contents
-1. <a href="#available-endpoints">Intro</a>
+1. <a href="#available-endpoints">Available endpoints</a>
 2. <a href="#intro">Intro</a>
 3. <a href="#instructions">Instructions</a>
 
@@ -17,4 +17,6 @@ At the moment the available endpoints of the API are:
 * [[GET] atm](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-atm)
 * [[GET] assiduity](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-assiduity)
 * [[GET] grades/{type}](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-gradestype)
+* [[GET] menu/{language}](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-menulanguage)
+* [[GET] queue](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-queue)
 * [[GET] schedule](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-schedule)
