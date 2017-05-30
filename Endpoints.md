@@ -28,7 +28,7 @@ The endpoint is only available using HTTP GET method. It requires a valid `token
 ### Response
 The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing all of the exams that the student can attend.
 ```JSON
-{ "status": "Ok", "message": [{ "Algoritmos e Estruturas de Dados II": [{ "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-06-05 18:00", "tipologia": "EX", "sala": [ "208", "210" ], "curso": "INN2" }, { "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-07-05 18:00", "tipologia": "ER", "sala": [ "210" ], "curso": "INN2" }, { "responsavel": [ "André Ribeiro Pinto", "José Manuel Torres" ], "data": "2017-07-25 18:00", "tipologia": "EE", "sala": [ "104" ], "curso": "INN2" } ] }] }
+{ "status" : "Ok", "message" : [ { "2017-06-05" : [ { "assignee" : [ "André Ribeiro Pinto", "José Manuel Torres" ], "subject" : "Algoritmos e Estruturas de Dados II", "typology" : "EX", "course" : "INN2", "time" : "18:00", "room" : [ "208", "210" ] }, { "assignee" : [ "Feliz Ribeiro Gouveia", "José Manuel Torres", "Luis Borges Gouveia", "Nuno Magalhães Ribeiro", "Paulo Rurato", "Pedro Sobral", "Rui Silva Moreira" ], "subject" : "Laboratório de Projeto Integrado", "typology" : "EX", "course" : "INN3", "time" : "20:00", "room" : [ "205" ] } ] } ] }
 ```
 ## [GET] grades/{type}
 Please check bellow the accepted `types` when using the `[GET] grades` endpoint.
