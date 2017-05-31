@@ -41,7 +41,7 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```
 ### {detailed}
 
-The endpoint is only available using HTTP GET method. It requires a valid token field on the payload and will fail if the requirements aren't met. To get a token please refer to [POST] Login (https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
+The endpoint is only available using HTTP GET method. It requires a valid token field on the payload and will fail if the requirements aren't met. To get a token please refer to [[POST] Login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
 
 #### Response
 
