@@ -11,3 +11,4 @@
         * [menu](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-menulanguage)
         * [queue](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-queue)
         * [schedule](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-schedule)
+        * [teachers](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-teachersparameters)
