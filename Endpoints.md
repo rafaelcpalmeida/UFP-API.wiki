@@ -41,11 +41,11 @@ The response is a JSON with the `status` and `message` keys. `status` indicates 
 ```
 ### {detailed}
 
-The endpoint is only available using HTTP GET method. It requires a valid token field on the payload and will fail if the requirements aren't met. To get a token please refer to [POST] Login
+The endpoint is only available using HTTP GET method. It requires a valid token field on the payload and will fail if the requirements aren't met. To get a token please refer to [POST] Login (https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login)
 
 #### Response
 
-The response is a JSON with the status and message keys. status indicates the status of the endpoint calling. The message, if successful, is a JSON string containing all of the detailed grades for the student.
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The message, if successful, is a JSON string containing all of the detailed grades for the student.
 ```JSON
 { "status" : "Ok", "message" : { "2011\/12" : { "Projecto Integrado de Aplicações Web do Lado do Cliente" : [ { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Projecto de Grupo", "nota" : "16" }, { "unidade" : "Projecto Integrado de Aplicações Web do Lado do Cliente", "elemento" : "Teste Escrito", "nota" : "8.5" } ], "Comunicação Educacional para a Web" : [ { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_1", "nota" : "16" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_2", "nota" : "13" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_3", "nota" : "17" }, { "unidade" : "Comunicação Educacional para a Web", "elemento" : "Projeto_4", "nota" : "15" } ] } } }
 ```
@@ -69,4 +69,23 @@ The endpoint is only available using HTTP GET method. It requires a valid `token
 The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing the schedule of the current semester for each day.
 ```JSON
 { "status" : "Ok", "message" : { "2017-05-02" : [ { "inicio" : "18:00", "termo" : "20:00", "tipo" : "TP", "sala" : "109", "unidade" : "Algoritmos e Estruturas de Dados II" } ], "2017-03-28" : [ { "inicio" : "18:00", "termo" : "20:00", "tipo" : "TP", "sala" : "109", "unidade" : "Algoritmos e Estruturas de Dados II" } ], "2017-05-03" : [ { "inicio" : "20:00", "termo" : "22:00", "tipo" : "PL", "sala" : "208", "unidade" : "Multimédia II" }, { "inicio" : "20:00", "termo" : "22:00", "tipo" : "TP", "sala" : "109", "unidade" : "Matemática II" } ] } }
+```
+## [GET] teachers/{parameters}
+Please check bellow the accepted `parameters` when using the `[GET] teachers` endpoint.
+### {all}
+The endpoint is only available using HTTP GET method. It doesn't require any kind of authentication.
+#### Response
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The `message`, if successful, is a JSON string containing the names and initials for every teacher.
+```JSON
+{ "status" : "Ok", "message" : [ { "sigla" : "ABP", "nome" : "Abel Salgado" }, { "sigla" : "ADE", "nome" : "Adérito Seixas" }, { "sigla" : "API", "nome" : "Adriana Pimenta" }, { "sigla" : "JMC", "nome" : "Aguiar Coelho" }, { "sigla" : "COR", "nome" : "Alberto Correia" }, { "sigla" : "ALD", "nome" : "Aldina Manuela" }, { "sigla" : "NAR", "nome" : "Alexandra Arcanjo" }, { "sigla" : "IAS", "nome" : "Alexandra Martins" }, { "sigla" : "AEC", "nome" : "Alexandrine Carvalho" }, { "sigla" : "ALI", "nome" : "Alice Martins" }, { "sigla" : "AMB", "nome" : "Allison Byrne" }, { "sigla" : "ACP", "nome" : "Álvaro Campelo" } ] }
+```
+### {inital}
+
+The endpoint is only available using HTTP GET method. It doesn't require any kind of authentication.
+
+#### Response
+
+The response is a JSON with the `status` and `message` keys. `status` indicates the status of the endpoint calling. The message, if successful, is a JSON string containing the contacts and the hours that the teacher can meet with students. Returns also the last time those information were updated.
+```JSON
+{ "email" : "csoares@ufp.edu.pt", "schedule" : { "Atendimento (Porto)" : [ "Quarta das 13:00 às 14:00", "Quarta das 16:00 às 18:00", "Quinta das 18:00 às 19:00" ] }, "name" : "Prof. Doutor Christophe Soares", "last_update" : "2017-01-29" }
 ```
