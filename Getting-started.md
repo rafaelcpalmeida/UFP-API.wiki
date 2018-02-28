@@ -11,7 +11,7 @@ These are post-installation instructions. If you're looking for installation ins
 
 The [[POST] login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login) endpoint returns an `AES 256` encrypted string. It uses Lumen's built-in encrypt functions, more information can be found at [Lumen documentation](https://lumen.laravel.com/docs/5.4/encryption). In order to work properly the `APP_KEY` option of your `.env` file MUST be a 32 character randomly generated string.
 
-The API also supports encrypted responses. In order to receive responses in the encrypted format, you have to pass the `encrypted` key with `true` as its value on the request payload.
+The API also supports encrypted responses. In order to receive responses in the encrypted format, you have to pass the `secure` key with `true` as its value on the request payload.
 
 ## Using endpoints
 When the endpoint requires authentication you must pass the given token, previously calling the [login](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#post-login) method, `json encoded` in the body payload.
