@@ -6,7 +6,7 @@
     * [GET]
         * [atm](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-atm)
         * [assiduity](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-assiduity)
-        * [exams](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-exam)
+        * [exams](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-exams)
         * [grades](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-gradestype)
         * [menu](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-menulanguage)
         * [queue](https://github.com/rafaelcpalmeida/UFP-API/wiki/Endpoints#get-queue)
